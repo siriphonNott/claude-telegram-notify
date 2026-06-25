@@ -1,0 +1,11 @@
+# user secrets & runtime artifacts (never commit)
+config.json
+state/
+*.log
+
+# python
+__pycache__/
+*.pyc
+
+# os
+.DS_Store
