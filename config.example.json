@@ -1,0 +1,13 @@
+{
+  "bot_token": "123456789:REPLACE-WITH-YOUR-BOTFATHER-TOKEN",
+  "chat_id": "-1001234567890",
+  "enabled": true,
+  "language": "en",
+  "timezone": null,
+  "skip_prompt_prefixes": [
+    "<task-notification",
+    "<system-reminder",
+    "<local-command-stdout",
+    "<local-command-stderr"
+  ]
+}
