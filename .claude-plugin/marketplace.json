@@ -1,0 +1,14 @@
+{
+  "name": "claude-telegram-notify",
+  "description": "Telegram task-completion notifier for Claude Code.",
+  "owner": {
+    "name": "siriphonNott"
+  },
+  "plugins": [
+    {
+      "name": "telegram-notify",
+      "source": "./",
+      "description": "Send a Telegram notification when Claude Code finishes a turn (duration + token usage). Bilingual EN/TH, configured per-user via /telegram-notify setup."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "telegram-notify",
+  "version": "1.0.0",
+  "description": "Send a task-completion notification to a Telegram chat whenever Claude Code finishes a turn. Bilingual (English/Thai), zero-dependency, configured per-user.",
+  "author": {
+    "name": "siriphonNott"
+  }
+}
