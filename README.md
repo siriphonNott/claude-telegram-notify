@@ -12,22 +12,9 @@ and token usage. Bilingual (**English / Thai**), zero runtime dependencies
 > Start a long task, walk away, and get pinged on your phone the moment Claude
 > is done — with exactly how long it took and how many tokens it cost.
 
-```
-✅ Task completed
-
-❓ Prompt
-▍ refactor the auth module and add tests
-
-📁 Repo: my-app (main)
-💻 Platform: Claude Code
-🕐 Start: 16 Jun 2026, 14:09:33
-🏁 End: 16 Jun 2026, 14:11:48
-⏱️ Duration: 2m 15s
-
-🔢 Token: 282,259
-   in 9,752 · out 19,351
-   cache read 214,551 · created 38,605
-```
+<p align="center">
+  <img src="docs/screenshot.png" alt="Telegram notification sent by Claude Code when a task finishes" width="380">
+</p>
 
 ---
 
